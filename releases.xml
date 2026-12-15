@@ -9,8 +9,21 @@
     <managingEditor>noreply@cryptographic-triangles.org (Cryptographic Triangles)</managingEditor>
     <webMaster>noreply@cryptographic-triangles.org (Cryptographic Triangles)</webMaster>
     <copyright>Copyright © 2014–2026 Cryptographic Triangles. Released under the MIT License.</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 13:47:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:49:57 +0000</lastBuildDate>
     <generator>tri-website-rss-generator (GitHub Actions)</generator>
+    <item>
+      <title>v6.2.6.8</title>
+      <link>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.8</link>
+      <guid isPermaLink="false">tri-release-classic-wallet-v6.2.6.8-f875bddc</guid>
+      <pubDate>Mon, 14 Dec 2026 23:18:05 +0000</pubDate>
+      <author>noreply@github.com (github-actions[bot])</author>
+      <category>release</category>
+      <category>classic-wallet</category>
+      <description><![CDATA[<h2>What's Changed</h2>
+<ul><li>fix(checkpoints): rebase canonical tip to 2,200,899 [DO NOT MERGE — snapshot SHA256 pending] by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/34</li></ul>
+<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.7...v6.2.6.8</p>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-6.2.6.8-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.8-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.8">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+    </item>
     <item>
       <title>Cryptographic Triangles 7.0.3</title>
       <link>https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.3</link>
