@@ -48,6 +48,19 @@ live registries; tri7 speaks clearnet in addition to Tor/I2P (the classic wallet
 Tor/I2P-only by default); both clients are MIT-licensed (classic `COPYING`, tri7
 `LICENSE`).
 
+## Release checks
+
+Run `python3 -m unittest test_releases` offline. Run `python3 check_releases.py`
+to compare both GitHub latest stable releases against the RSS feed, download
+tables and agent text. The full `validate_site.py` includes this check.
+The read-only audit also runs on pull requests and every six hours.
+
+If a release changes, review the tagged source, build results and package
+registries separately. Refresh the feed with `python3 generate_rss.py` and
+update the current sections of both `index.html` and `llms.txt`. Keep historical
+versions and independently versioned channels intact. The audit compares
+GitHub metadata, so verify downloaded bytes separately before installation.
+
 ## License
 
 Content released under the MIT License, matching the

@@ -9,7 +9,7 @@
     <managingEditor>noreply@cryptographic-triangles.org (Cryptographic Triangles)</managingEditor>
     <webMaster>noreply@cryptographic-triangles.org (Cryptographic Triangles)</webMaster>
     <copyright>Copyright © 2014–2026 Cryptographic Triangles. Released under the MIT License.</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 13:49:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:59:45 +0000</lastBuildDate>
     <generator>tri-website-rss-generator (GitHub Actions)</generator>
     <item>
       <title>v6.2.6.8</title>
@@ -19,10 +19,11 @@
       <author>noreply@github.com (github-actions[bot])</author>
       <category>release</category>
       <category>classic-wallet</category>
-      <description><![CDATA[<h2>What's Changed</h2>
+      <description><![CDATA[<p><strong>Site clarification:</strong> The warning in the PR title is historical. The <a href="https://github.com/SamiAhmed7777/triangles_v5/blob/v6.2.6.8/src/checkpoints.cpp">tagged source</a> pins the snapshot SHA-256 at block 2,203,924.</p>
+<h2>What's Changed</h2>
 <ul><li>fix(checkpoints): rebase canonical tip to 2,200,899 [DO NOT MERGE — snapshot SHA256 pending] by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/34</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.7...v6.2.6.8</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-6.2.6.8-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.8-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.8">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-6.2.6.8-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.8-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>95442640fc1a535048052c82f58ec4376b0aa80d6df1cf5579e7e514ff775b48</code></p>]]></description>
     </item>
     <item>
       <title>Cryptographic Triangles 7.0.3</title>
@@ -50,7 +51,7 @@
 <h2>SHA256 (digest-pinned — the in-app updater verifies these)</h2>
 <pre><code class="language-">707c8699a4af9d91b42eb0f43b2ef1762d17dfde7f7168171667fb9be26dd563  CryptographicTriangles-7.0.3-win64-setup.exe
 49b60ceef911ad68c7c322e4c70a5e1da8f1280012506bcb926f9107f8524ed0  CryptographicTriangles-7.0.3-win64-gui-portable-tor.zip</code></pre>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-win64-setup.exe">CryptographicTriangles-7.0.3-win64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.3">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-win64-setup.exe">CryptographicTriangles-7.0.3-win64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>707c8699a4af9d91b42eb0f43b2ef1762d17dfde7f7168171667fb9be26dd563</code></p>]]></description>
     </item>
     <item>
       <title>Cryptographic Triangles 7.0.2</title>
@@ -66,7 +67,7 @@
 6e59273cbc198914fb24c989142bb8610563a63ea1deb2c2c2ca5b6fc3cb84f5  CryptographicTriangles-7.0.2-win64-setup.exe
 8adf9b6743624286b1003f4aa69d1993c2ed8fc5a321a1122e3037863e2064fe  CryptographicTriangles-7.0.2-win64-gui-portable.exe
 07d2e83ba17922b8a3a00bacf35643bef82632615e1d5a2ce9991c21662b68fd  CryptographicTriangles-7.0.2-win64-tri7d.exe
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.2/CryptographicTriangles-7.0.2-win64-setup.exe">CryptographicTriangles-7.0.2-win64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.2/CryptographicTriangles-7.0.2-win64-setup.exe">CryptographicTriangles-7.0.2-win64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>6e59273cbc198914fb24c989142bb8610563a63ea1deb2c2c2ca5b6fc3cb84f5</code></p>]]></description>
     </item>
     <item>
       <title>Cryptographic Triangles 7.0.1</title>
@@ -78,7 +79,7 @@
       <category>tri7</category>
       <description><![CDATA[<p>Seed phrases everywhere: BIP39 create/restore + one-click seed migration (sweep-to-seed). Auto-updater. One-folder wallet design. From-zero P2P sync (2.2M blocks in under an hour).</p>
 <p>SHA256 (win64-setup.exe): 1cfd15c9435b513df7cfbe2597cdcded62496e1711fd403d58be1d8cf25f578d</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.1/CryptographicTriangles-7.0.1-win64-setup.exe">CryptographicTriangles-7.0.1-win64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.1">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.1/CryptographicTriangles-7.0.1-win64-setup.exe">CryptographicTriangles-7.0.1-win64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>1cfd15c9435b513df7cfbe2597cdcded62496e1711fd403d58be1d8cf25f578d</code></p>]]></description>
     </item>
     <item>
       <title>Cryptographic Triangles 7.0.0</title>
@@ -105,7 +106,7 @@
 <li>CryptographicTriangles-7.0.0-win64-tri7d.exe - daemon</li></ul>
 <h2>Other platforms</h2>
 Linux/macOS/ARM64: build from source (see README) or use the tridock Docker image / tri-pi Raspberry Pi package.
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.0/CryptographicTriangles-7.0.0-win64-setup.exe">CryptographicTriangles-7.0.0-win64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.0/CryptographicTriangles-7.0.0-win64-setup.exe">CryptographicTriangles-7.0.0-win64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>f582e8f5a1aabd0514b1064748720b725805c67076338f64eae1aded4f6f9797</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.6.7</title>
@@ -116,7 +117,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.6...v6.2.6.7</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.7/Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.7">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.7/Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>e4d5325a99283ec7f963c314884d850ab1ffc8a0d9eaa5aea01bf30e7289ef62</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.6.6</title>
@@ -127,7 +128,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.4...v6.2.6.6</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.6/Cryptographic-Triangles-6.2.6.6-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.6-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.6">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.6/Cryptographic-Triangles-6.2.6.6-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.6-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>9fba566bde69bdfd0d0ac885d59a19b4493b0bb56508d13a431062466bbd760a</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.6.4</title>
@@ -138,7 +139,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.3...v6.2.6.4</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.4/Cryptographic-Triangles-6.2.6.4-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.4-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.4">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.4/Cryptographic-Triangles-6.2.6.4-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.4-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>d9b84b633f969e01e3653da10d731119f294916ead3193b921750f772b7b4e39</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.6.3</title>
@@ -149,7 +150,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.2...v6.2.6.3</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.3/Cryptographic-Triangles-6.2.6.3-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.3-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.3">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.3/Cryptographic-Triangles-6.2.6.3-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.3-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>7ecc866b49a6517f3eff322e924b44ff61db68dd582ba557e3e67797be542c14</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.6.2</title>
@@ -160,7 +161,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.1...v6.2.6.2</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.2/Cryptographic-Triangles-6.2.6.2-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.2-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.2/Cryptographic-Triangles-6.2.6.2-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.2-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>2760179a1647b278ca836ae4849e4efc8bddb35f7dde222d4a2f2a0eb953bc34</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.6.1</title>
@@ -171,7 +172,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.0...v6.2.6.1</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.1/Cryptographic-Triangles-6.2.6.1-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.1-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.1">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.1/Cryptographic-Triangles-6.2.6.1-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.1-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>d37c753dba02d7a99970f5ef618d339597036d7e7a90be7e25ec45cc6495e758</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.6.0</title>
@@ -182,7 +183,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.3...v6.2.6.0</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.0/Cryptographic-Triangles-6.2.6.0-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.0-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.0/Cryptographic-Triangles-6.2.6.0-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.0-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>0fca2b44a45fe8417b416402d9608270a8102b414b32a62ad77240dab0b4d5dd</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.3</title>
@@ -193,7 +194,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.2...v6.2.3</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.3/Cryptographic-Triangles-6.2.3-win-x64-setup.exe">Cryptographic-Triangles-6.2.3-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.3">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.3/Cryptographic-Triangles-6.2.3-win-x64-setup.exe">Cryptographic-Triangles-6.2.3-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>9d4d33e392225484a99f2a8f73aaae6d9555ed95356e0a2f5c81427ca59297b5</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.2</title>
@@ -204,7 +205,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.0...v6.2.2</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.2/Cryptographic-Triangles-6.2.2-win-x64-setup.exe">Cryptographic-Triangles-6.2.2-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.2/Cryptographic-Triangles-6.2.2-win-x64-setup.exe">Cryptographic-Triangles-6.2.2-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>8f60c3f10521d292e1207c64f8e35eb3c54e933aaa281f3ec012d149f57ad54b</code></p>]]></description>
     </item>
     <item>
       <title>v6.2.0</title>
@@ -215,7 +216,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.9...v6.2.0</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.0/Cryptographic-Triangles-6.2.0-win-x64-setup.exe">Cryptographic-Triangles-6.2.0-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.0/Cryptographic-Triangles-6.2.0-win-x64-setup.exe">Cryptographic-Triangles-6.2.0-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>492ad085882f04f66ecb7a9e5ecd011726c78006093d5db03cc46870a7dded99</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.9</title>
@@ -228,7 +229,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <description><![CDATA[<h2>What's Changed</h2>
 <ul><li>Import from curiousbank/triangles_v5: agent/wallet-security-hardening (cherry-picked, checkpoint pin dropped) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/32</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.8...v6.1.9</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.9/Cryptographic-Triangles-6.1.9-win-x64-setup.exe">Cryptographic-Triangles-6.1.9-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.9">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.9/Cryptographic-Triangles-6.1.9-win-x64-setup.exe">Cryptographic-Triangles-6.1.9-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>b7c16289b716900620e56f6428cee539edc28cdc812e002fe5cc7dd633d2345b</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.8</title>
@@ -244,7 +245,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
 <em> test: keystore + V5 soft-cap coverage by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/29
 </em> ci: make test-linux-unit a blocking gate (was soft-fail) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/30
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.7...v6.1.8</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.8/Cryptographic-Triangles-6.1.8-win-x64-setup.exe">Cryptographic-Triangles-6.1.8-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.8">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.8/Cryptographic-Triangles-6.1.8-win-x64-setup.exe">Cryptographic-Triangles-6.1.8-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>119f28d8a727ae3c09bda7467760c62cdb0256ee10ecd079ebdefda1ff2845db</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.7</title>
@@ -258,7 +259,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
 <em> ui: force Total label to true bold (font-weight: 900) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/24
 </em> release: v6.1.7 by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/25
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.6...v6.1.7</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.7/Cryptographic-Triangles-6.1.7-win-x64-setup.exe">Cryptographic-Triangles-6.1.7-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.7">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.7/Cryptographic-Triangles-6.1.7-win-x64-setup.exe">Cryptographic-Triangles-6.1.7-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>23e97cf4d1f688cfa23de67285d9a8c185582d5f17b6a7eb00cabcac145e5ab3</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.6</title>
@@ -273,7 +274,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
 </em> chore(release): release-pipeline polish for v6.1.6 by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/22
 <ul><li>release: v6.1.6 by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/23</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.5...v6.1.6</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.6/Cryptographic-Triangles-6.1.6-win-x64-setup.exe">Cryptographic-Triangles-6.1.6-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.6">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.6/Cryptographic-Triangles-6.1.6-win-x64-setup.exe">Cryptographic-Triangles-6.1.6-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>6196fd36d5287f7b147b7179fcca23916e9a582524c1057c7163a4bf12c32b7e</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.5</title>
@@ -302,7 +303,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
 <h2>What's Changed since v6.1.4</h2>
 <p><em> qt: align wallet brand colors with logo (#e32105) by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/13">#13</a><br></em> audit: test repair + walletdb SQLite cursor fix + consensus safety suite by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/14">#14</a><br><em> main: extend assumeValid fast path past hardcoded checkpoints by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/15">#15</a><br></em> infra: reproducible builds and signed release pipeline by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/16">#16</a><br><em> ci: fix sanitizer failures by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/17">#17</a><br></em> consensus: keep live PoS checks during stale-tip IBD by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/18">#18</a><br><em> ui: recolor overview — yellow icons, green positive balances, red-off I2P/Tor by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/19">#19</a><br></em> fix(wallet): prevent exit-hang on Windows from detached Tor/I2P threads by @SamiAhmed7777 in <a href="https://github.com/SamiAhmed7777/triangles_v5/pull/20">#20</a></p>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.4...v6.1.5</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.5/Cryptographic-Triangles-6.1.5-win-x64-setup.exe">Cryptographic-Triangles-6.1.5-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.5">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.5/Cryptographic-Triangles-6.1.5-win-x64-setup.exe">Cryptographic-Triangles-6.1.5-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>484c751bacc8f5ce1b249860403a8dc56319e09ea5e7f6d5f6dd53bf0ed87d93</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.4</title>
@@ -315,7 +316,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <description><![CDATA[<h2>What's Changed</h2>
 <ul><li>HD wallet: outline HD status letters in TRI brand red (#f26522) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/12</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.3...v6.1.4</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.4/Cryptographic-Triangles-6.1.4-win-x64-setup.exe">Cryptographic-Triangles-6.1.4-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.4">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.4/Cryptographic-Triangles-6.1.4-win-x64-setup.exe">Cryptographic-Triangles-6.1.4-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>64207bc53da3138ee278e1d435bce9db79b29bd2b28eb486ac8d895f6d357ae3</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.3</title>
@@ -326,7 +327,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.2...v6.1.3</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.3/Cryptographic-Triangles-6.1.3-win-x64-setup.exe">Cryptographic-Triangles-6.1.3-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.3">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.3/Cryptographic-Triangles-6.1.3-win-x64-setup.exe">Cryptographic-Triangles-6.1.3-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>679067e248b9f64bba0b48d97e29e0bf37da4fb3e338eaa65f98339db5821670</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.2</title>
@@ -353,7 +354,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
 <p>This release is preserved for git-history reasons (so <code>git checkout v6.1.2</code><br>still resolves to a buildable commit), but the binary artifacts here are<br>effectively dead. If you downloaded v6.1.2 in the ~13h window between its<br>publication and the v6.1.3 cut, please re-download v6.1.3.</p>
 <p>---</p>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.1...v6.1.2</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.2/Cryptographic-Triangles-6.1.2-win-x64-setup.exe">Cryptographic-Triangles-6.1.2-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.2/Cryptographic-Triangles-6.1.2-win-x64-setup.exe">Cryptographic-Triangles-6.1.2-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>694306236a6638ae26c33b950bafde6d1da54ff3400b4845d5f90fce1163ff3b</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.1</title>
@@ -364,7 +365,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.1.0...v6.1.1</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.1/Cryptographic-Triangles-6.1.1-win-x64-setup.exe">Cryptographic-Triangles-6.1.1-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.1">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.1/Cryptographic-Triangles-6.1.1-win-x64-setup.exe">Cryptographic-Triangles-6.1.1-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>31f54224e836f5cb5bb7b49e64f90c52cebba79ce9f670472acfe3ac093764e3</code></p>]]></description>
     </item>
     <item>
       <title>v6.1.0</title>
@@ -375,7 +376,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.0.0...v6.1.0</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.0/Cryptographic-Triangles-6.1.0-win-x64-setup.exe">Cryptographic-Triangles-6.1.0-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.0/Cryptographic-Triangles-6.1.0-win-x64-setup.exe">Cryptographic-Triangles-6.1.0-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>c68be40bb2133eb2daa56cabfdb936083edab164fb7775eb24fdcc3224fa0359</code></p>]]></description>
     </item>
     <item>
       <title>v6.0.0-rc1-cpp20-wallet-rebase</title>
@@ -386,7 +387,7 @@ Linux/macOS/ARM64: build from source (see README) or use the tridock Docker imag
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.0.0...v6.0.0-rc1-cpp20-wallet-rebase</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.0.0-rc1-cpp20-wallet-rebase/Cryptographic-Triangles-6.0.0-rc1-cpp20-wallet-rebase-win-x64-setup.exe">Cryptographic-Triangles-6.0.0-rc1-cpp20-wallet-rebase-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.0.0-rc1-cpp20-wallet-rebase">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.0.0-rc1-cpp20-wallet-rebase/Cryptographic-Triangles-6.0.0-rc1-cpp20-wallet-rebase-win-x64-setup.exe">Cryptographic-Triangles-6.0.0-rc1-cpp20-wallet-rebase-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>56dc29c8a36223d098f83ab7e41db6bb29622f1c3218888699542d37511b9109</code></p>]]></description>
     </item>
     <item>
       <title>v6.0.0 — I2P + Compact Blocks + RocksDB + Fork Detection</title>
@@ -414,7 +415,7 @@ All prior v5.9.x releases remain available below.
 <h2>What's Changed</h2>
 <em> V6/snapshotnet rocksdb by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/11
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.95...v6.0.0</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.0.0/Cryptographic-Triangles-6.0.0-win-x64-setup.exe">Cryptographic-Triangles-6.0.0-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.0.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.0.0/Cryptographic-Triangles-6.0.0-win-x64-setup.exe">Cryptographic-Triangles-6.0.0-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>8ba79ff18c3168f02d413cc35ab403c5583cd6212d865dea0380a074f53236d2</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.25</title>
@@ -427,7 +428,7 @@ All prior v5.9.x releases remain available below.
       <description><![CDATA[<h2>What's Changed</h2>
 <ul><li>smsgDB: self-heal on unknown checksum type (RocksDB version drift) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/10</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.24...v5.9.25</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.25/Cryptographic-Triangles-5.9.25-win-x64-setup.exe">Cryptographic-Triangles-5.9.25-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.25">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.25/Cryptographic-Triangles-5.9.25-win-x64-setup.exe">Cryptographic-Triangles-5.9.25-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>ff526ddc5442ef82dc91e1a684f72c97d70befb045377278fd3242ecd45e2e71</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.24</title>
@@ -438,7 +439,7 @@ All prior v5.9.x releases remain available below.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.23...v5.9.24</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.24/Cryptographic-Triangles-5.9.24-win-x64-setup.exe">Cryptographic-Triangles-5.9.24-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.24">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.24/Cryptographic-Triangles-5.9.24-win-x64-setup.exe">Cryptographic-Triangles-5.9.24-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>17cc3f1d0b697efeaf006399f0d9c4b1420c0b932267e4bfaff90c1f4bba4d04</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.23</title>
@@ -449,7 +450,7 @@ All prior v5.9.x releases remain available below.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.22...v5.9.23</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.23/Cryptographic-Triangles-5.9.23-win-x64-setup.exe">Cryptographic-Triangles-5.9.23-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.23">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.23/Cryptographic-Triangles-5.9.23-win-x64-setup.exe">Cryptographic-Triangles-5.9.23-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>f970c1f7fa8609b676b51a9685a95bdde84f226707811c25f647b2c89974c7c7</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.22</title>
@@ -460,7 +461,7 @@ All prior v5.9.x releases remain available below.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.21...v5.9.22</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.22/Cryptographic-Triangles-5.9.22-win-x64-setup.exe">Cryptographic-Triangles-5.9.22-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.22">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.22/Cryptographic-Triangles-5.9.22-win-x64-setup.exe">Cryptographic-Triangles-5.9.22-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>3f80e4940ce25b7012291b977ef8e9947765d97b9a53a884141613b360a137d8</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.21</title>
@@ -471,7 +472,7 @@ All prior v5.9.x releases remain available below.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.20...v5.9.21</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.21/Cryptographic-Triangles-5.9.21-win-x64-setup.exe">Cryptographic-Triangles-5.9.21-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.21">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.21/Cryptographic-Triangles-5.9.21-win-x64-setup.exe">Cryptographic-Triangles-5.9.21-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>816d7124632e2c62b6bd7c3e8f9f401bc9581686e61ea51c911d788a69292cce</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.20</title>
@@ -482,7 +483,7 @@ All prior v5.9.x releases remain available below.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.19...v5.9.20</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.20/Cryptographic-Triangles-5.9.20-win-x64-setup.exe">Cryptographic-Triangles-5.9.20-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.20">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.20/Cryptographic-Triangles-5.9.20-win-x64-setup.exe">Cryptographic-Triangles-5.9.20-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>3b4387f65be129534a2a879c4d7eef4cd8449caeee3a10fb2f80295c841085cd</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.19 — Snapshot path overhaul (signature auth + auto-rebuild)</title>
@@ -516,7 +517,7 @@ Fresh datadir + signed utxo-snapshot.bin:
 <h2>What's Changed</h2>
 <ul><li>Add triangles-cli: JSON-RPC client (port bitcoin-cli pattern) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/7</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.18...v5.9.19</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.19/Cryptographic-Triangles-5.9.19-win-x64-setup.exe">Cryptographic-Triangles-5.9.19-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.19">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.19/Cryptographic-Triangles-5.9.19-win-x64-setup.exe">Cryptographic-Triangles-5.9.19-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>6aaf3149553710fe3808c5c28564696911a4f55946c34f745edb53e50ca1b3b0</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.18</title>
@@ -527,7 +528,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.17...v5.9.18</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.18/Cryptographic-Triangles-5.9.18-win-x64-setup.exe">Cryptographic-Triangles-5.9.18-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.18">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.18/Cryptographic-Triangles-5.9.18-win-x64-setup.exe">Cryptographic-Triangles-5.9.18-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>f8966ed5145019b36806daa7cf8c94c78cfd35922ae9899c326ececc78eebcce</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.17</title>
@@ -538,7 +539,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.16...v5.9.17</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.17/Cryptographic-Triangles-5.9.17-win-x64-setup.exe">Cryptographic-Triangles-5.9.17-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.17">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.17/Cryptographic-Triangles-5.9.17-win-x64-setup.exe">Cryptographic-Triangles-5.9.17-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>d6c7118b602344da8a40e4304f69e1b2f90fbf9c2579128429993ae5c1b7a0b1</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.16</title>
@@ -549,7 +550,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.15...v5.9.16</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.16/Cryptographic-Triangles-5.9.16-win-x64-setup.exe">Cryptographic-Triangles-5.9.16-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.16">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.16/Cryptographic-Triangles-5.9.16-win-x64-setup.exe">Cryptographic-Triangles-5.9.16-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>28a1a3150617cc0d824b8f3952bf40865db002c93b0a920bf4049655ca452bdf</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.15</title>
@@ -560,7 +561,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.14...v5.9.15</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.15/Cryptographic-Triangles-5.9.15-win-x64-setup.exe">Cryptographic-Triangles-5.9.15-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.15">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.15/Cryptographic-Triangles-5.9.15-win-x64-setup.exe">Cryptographic-Triangles-5.9.15-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>d68fc2f5e51386849b16cbca05e963e82e7a8c9e93346c3fa29a094ecf3eee6d</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.14</title>
@@ -573,7 +574,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <description><![CDATA[<h2>What's Changed</h2>
 <ul><li>HD wallet (BIP39/BIP32 seed phrases) - daemon + Qt by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/6</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.13...v5.9.14</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.14/Cryptographic-Triangles-5.9.14-win-x64-setup.exe">Cryptographic-Triangles-5.9.14-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.14">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.14/Cryptographic-Triangles-5.9.14-win-x64-setup.exe">Cryptographic-Triangles-5.9.14-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>2ad3014382d9f6e5e267dd4787b7a7584c3c74c0f6042989c095b0885fc475d3</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.13</title>
@@ -584,7 +585,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.12...v5.9.13</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.13/Cryptographic-Triangles-5.9.13-win-x64-setup.exe">Cryptographic-Triangles-5.9.13-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.13">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.13/Cryptographic-Triangles-5.9.13-win-x64-setup.exe">Cryptographic-Triangles-5.9.13-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>494ee3a8f62e5e95bae8dd98df46493c258ac7f58a4bfc993a215086b6e2aadf</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.12</title>
@@ -595,7 +596,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.11...v5.9.12</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.12/Cryptographic-Triangles-5.9.12-win-x64-setup.exe">Cryptographic-Triangles-5.9.12-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.12">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.12/Cryptographic-Triangles-5.9.12-win-x64-setup.exe">Cryptographic-Triangles-5.9.12-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>4f6722c1803040a7eb2d806cd3dea374221719288c1879968abd60f6e459182b</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.11</title>
@@ -606,7 +607,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.10...v5.9.11</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.11/Cryptographic-Triangles-5.9.11-win-x64-setup.exe">Cryptographic-Triangles-5.9.11-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.11">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.11/Cryptographic-Triangles-5.9.11-win-x64-setup.exe">Cryptographic-Triangles-5.9.11-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>f7a6dff85b33dc15d36c489951a5c180bf34488a8dea54dd3037bf98d62ea4ca</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.10</title>
@@ -617,7 +618,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.9...v5.9.10</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.10/Cryptographic-Triangles-5.9.10-win-x64-setup.exe">Cryptographic-Triangles-5.9.10-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.10">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.10/Cryptographic-Triangles-5.9.10-win-x64-setup.exe">Cryptographic-Triangles-5.9.10-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>c41c7ed9866f9d66e2133eff02c470cc1175ca4db77be3684a6e3018b84f1c69</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.9 - Remove Block 570 Checkpoint</title>
@@ -629,7 +630,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>classic-wallet</category>
       <description><![CDATA[<p>Removes block 570 hardened checkpoint that was locking DNS2/DNS3 onto Fork A. Nodes can now sync naturally to the 2.2M+ main chain.</p>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.8...v5.9.9</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.9/Cryptographic-Triangles-5.9.9-win-x64-setup.exe">Cryptographic-Triangles-5.9.9-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.9">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.9/Cryptographic-Triangles-5.9.9-win-x64-setup.exe">Cryptographic-Triangles-5.9.9-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>ebcdce910c8069e9ec163f90c26752bf94ceefaba9a8fa0356f6bd50ec2e9dff</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.8 — IBD stall fix</title>
@@ -641,7 +642,7 @@ Fresh datadir + signed utxo-snapshot.bin:
       <category>classic-wallet</category>
       <description><![CDATA[<p>IBD stall fix: restore IsInitialBlockDownload() time check, add block 570 checkpoint, fix version handler IBD bypass</p>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.7...v5.9.8</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.8/Cryptographic-Triangles-5.9.8-win-x64-setup.exe">Cryptographic-Triangles-5.9.8-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.8">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.8/Cryptographic-Triangles-5.9.8-win-x64-setup.exe">Cryptographic-Triangles-5.9.8-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>bb8536dc24d93b6e79ca05a159394293a595a6fc8d03e03129a390b734cf8736</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.7 — Infrastructure Hardening + RocksDB Backend</title>
@@ -675,7 +676,7 @@ See assets below for pre-built binaries.
 <li>No database migration required  </li>
 <li>RocksDB backend is opt-in (<code>-rocksdb</code> flag, requires BUILD_ROCKSDB=ON compile)</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.6...v5.9.7</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.7/Cryptographic-Triangles-5.9.7-win-x64-setup.exe">Cryptographic-Triangles-5.9.7-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.7">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.7/Cryptographic-Triangles-5.9.7-win-x64-setup.exe">Cryptographic-Triangles-5.9.7-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>85d5cbafcebe1ed325b134d55eb236aa165539a16d978b406505f0e08c234216</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.6 - Snapshot Recovery + IBD Fix + RocksDB Backend</title>
@@ -695,7 +696,7 @@ See assets below for pre-built binaries.
 Built for Windows (Qt+daemon), Linux (Qt+daemon), macOS (Apple Silicon).
 ARM64 build via tri-pi repository.
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.5...v5.9.6</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.6/Cryptographic-Triangles-5.9.6-win-x64-setup.exe">Cryptographic-Triangles-5.9.6-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.6">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.6/Cryptographic-Triangles-5.9.6-win-x64-setup.exe">Cryptographic-Triangles-5.9.6-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>9d8b0a7ba38b8d51639750e093aec38bf7f2598dbd00b241b05db3523277441e</code></p>]]></description>
     </item>
     <item>
       <title>v5.95</title>
@@ -706,7 +707,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.25...v5.95</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.95/Cryptographic-Triangles-5.95-win-x64-setup.exe">Cryptographic-Triangles-5.95-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.95">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.95/Cryptographic-Triangles-5.95-win-x64-setup.exe">Cryptographic-Triangles-5.95-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>707a89017c6ac4bf0f8cc8e5a12958ff2eb6bf0ed8211ea6f8219122ccd83329</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.5</title>
@@ -717,7 +718,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.2...v5.9.5</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.5/Cryptographic-Triangles-5.9.5-win-x64-setup.exe">Cryptographic-Triangles-5.9.5-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.5">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.5/Cryptographic-Triangles-5.9.5-win-x64-setup.exe">Cryptographic-Triangles-5.9.5-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>62ecf26f2d068d0671ea52b492b1a2e66fc6dd58e0c2c3757097fc07737658e3</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.2</title>
@@ -731,7 +732,7 @@ ARM64 build via tri-pi repository.
 <em> Update block explorer URL on Qt wallet Overview page by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/4
 </em> Add full-chain supply recalculation RPC by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/5
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.9.0...v5.9.2</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.2/Cryptographic-Triangles-5.9.2-win-x64-setup.exe">Cryptographic-Triangles-5.9.2-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.2/Cryptographic-Triangles-5.9.2-win-x64-setup.exe">Cryptographic-Triangles-5.9.2-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>c4b0ab88a255ba0c474fdb78a44b515b141b61bad5a022095c4d9dddea9db210</code></p>]]></description>
     </item>
     <item>
       <title>v5.9.0</title>
@@ -742,7 +743,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.8.6...v5.9.0</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.0/Cryptographic-Triangles-5.9.0-win-x64-setup.exe">Cryptographic-Triangles-5.9.0-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.0/Cryptographic-Triangles-5.9.0-win-x64-setup.exe">Cryptographic-Triangles-5.9.0-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>9a3402f0795be1543e9e0289a7e5be3b0787ac695c2ff8dbe81fdf2821e16fc9</code></p>]]></description>
     </item>
     <item>
       <title>v5.8.6</title>
@@ -753,7 +754,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.8.5...v5.8.6</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.6/Cryptographic-Triangles-5.8.6-win-x64-setup.exe">Cryptographic-Triangles-5.8.6-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.8.6">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.6/Cryptographic-Triangles-5.8.6-win-x64-setup.exe">Cryptographic-Triangles-5.8.6-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>5c833155afcf34d4369b891b0fc96f577b4607f284a96639e1a6c44a4ed6e119</code></p>]]></description>
     </item>
     <item>
       <title>v5.8.5</title>
@@ -764,7 +765,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.8.3...v5.8.5</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.5/Cryptographic-Triangles-5.8.5-win-x64-setup.exe">Cryptographic-Triangles-5.8.5-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.8.5">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.5/Cryptographic-Triangles-5.8.5-win-x64-setup.exe">Cryptographic-Triangles-5.8.5-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>87158abf19c47431ef1730ccc6dcd184177effe202e4d55e8bb27a5b463ad979</code></p>]]></description>
     </item>
     <item>
       <title>v5.8.3</title>
@@ -775,7 +776,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.8.2...v5.8.3</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.3/Cryptographic-Triangles-5.8.3-win-x64-setup.exe">Cryptographic-Triangles-5.8.3-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.8.3">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.3/Cryptographic-Triangles-5.8.3-win-x64-setup.exe">Cryptographic-Triangles-5.8.3-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>7af7d8e1e0896e5fd81983b81e4bcce8915feb45c572f207d5ee779583595851</code></p>]]></description>
     </item>
     <item>
       <title>Triangles v5.8.2 - Critical Stability Release</title>
@@ -834,7 +835,7 @@ ARM64 build via tri-pi repository.
 <p>---</p>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.8.1...v5.8.2</p>
 <p>Built with ❤️ by the Triangles community</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.2/Cryptographic-Triangles-5.8.2-win-x64-setup.exe">Cryptographic-Triangles-5.8.2-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.8.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.2/Cryptographic-Triangles-5.8.2-win-x64-setup.exe">Cryptographic-Triangles-5.8.2-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>05c6fda36b886d052b09d126a32c77df5520b55d1386928717bf1cf06fe62278</code></p>]]></description>
     </item>
     <item>
       <title>v5.8.1</title>
@@ -845,7 +846,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.8.0...v5.8.1</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.1/Cryptographic-Triangles-5.8.1-win-x64-setup.exe">Cryptographic-Triangles-5.8.1-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.8.1">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.1/Cryptographic-Triangles-5.8.1-win-x64-setup.exe">Cryptographic-Triangles-5.8.1-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>96e525a8750dd0d58133e1e4aa3b08f70f2856fe6efb98a828b14ae8b69c410b</code></p>]]></description>
     </item>
     <item>
       <title>v5.8.0</title>
@@ -856,7 +857,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.7.9...v5.8.0</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.0/Cryptographic-Triangles-5.8.0-win-x64-setup.exe">Cryptographic-Triangles-5.8.0-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.8.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.8.0/Cryptographic-Triangles-5.8.0-win-x64-setup.exe">Cryptographic-Triangles-5.8.0-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>9a022759624e431b7e7970d42ee9776fd0cfc8fc5e315c57130b1138aaad7ae3</code></p>]]></description>
     </item>
     <item>
       <title>v5.7.9</title>
@@ -867,7 +868,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.7.8...v5.7.9</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.9/Cryptographic-Triangles-5.7.9-win-x64-setup.exe">Cryptographic-Triangles-5.7.9-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.7.9">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.9/Cryptographic-Triangles-5.7.9-win-x64-setup.exe">Cryptographic-Triangles-5.7.9-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>d55cbdf4b24eeae11b9d8b30560903fb00b2e2cc72f255a1b4b9e5657ca47395</code></p>]]></description>
     </item>
     <item>
       <title>v5.7.8</title>
@@ -878,7 +879,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.7.7...v5.7.8</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.8/Cryptographic-Triangles-5.7.8-win-x64-setup.exe">Cryptographic-Triangles-5.7.8-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.7.8">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.8/Cryptographic-Triangles-5.7.8-win-x64-setup.exe">Cryptographic-Triangles-5.7.8-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>0d7827b05a5b8dd18632edf6dca72263c3bb4be735fd8ede046878dc21239753</code></p>]]></description>
     </item>
     <item>
       <title>v5.7.7</title>
@@ -895,7 +896,7 @@ ARM64 build via tri-pi repository.
 <h2>New Contributors</h2>
 </em> @SamiAhmed7777 made their first contribution in https://github.com/SamiAhmed7777/triangles_v5/pull/1
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.7.6...v5.7.7</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.7/Cryptographic-Triangles-5.7.7-win-x64-setup.exe">Cryptographic-Triangles-5.7.7-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.7.7">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.7/Cryptographic-Triangles-5.7.7-win-x64-setup.exe">Cryptographic-Triangles-5.7.7-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>f88034beb3309a1abcbeac533238a87e0caebb4d6ffc40499f3d7ed413de046b</code></p>]]></description>
     </item>
     <item>
       <title>v5.7.6</title>
@@ -906,7 +907,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.7.5...v5.7.6</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.6/Cryptographic-Triangles-5.7.6-win-x64-setup.exe">Cryptographic-Triangles-5.7.6-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.7.6">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.6/Cryptographic-Triangles-5.7.6-win-x64-setup.exe">Cryptographic-Triangles-5.7.6-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>a803aecbf02a1dd45b35993b441db733668a908ab26e9c08eaddbf14978b34ea</code></p>]]></description>
     </item>
     <item>
       <title>v5.7.5</title>
@@ -917,7 +918,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.5.6...v5.7.5</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.5/Cryptographic-Triangles-5.7.5-win-x64-setup.exe">Cryptographic-Triangles-5.7.5-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.7.5">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.7.5/Cryptographic-Triangles-5.7.5-win-x64-setup.exe">Cryptographic-Triangles-5.7.5-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>6edad2199a7095399e35d2135a3813545f345fb14ce5f36e4a30e14fc7d38249</code></p>]]></description>
     </item>
     <item>
       <title>v5.5.6</title>
@@ -928,7 +929,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.5.5...v5.5.6</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.6/Cryptographic-Triangles-5.5.6-win-x64-setup.exe">Cryptographic-Triangles-5.5.6-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.6">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.6/Cryptographic-Triangles-5.5.6-win-x64-setup.exe">Cryptographic-Triangles-5.5.6-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>065f684054d3849aa16604b623221dbfda6d9689d96650867a5273cf1d790598</code></p>]]></description>
     </item>
     <item>
       <title>v5.5.5</title>
@@ -939,7 +940,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.5.4...v5.5.5</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.5/Cryptographic-Triangles-5.5.5-win-x64-setup.exe">Cryptographic-Triangles-5.5.5-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.5">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.5/Cryptographic-Triangles-5.5.5-win-x64-setup.exe">Cryptographic-Triangles-5.5.5-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>3721227c0660d5758f03ee74842e325975e78b108568b84baecad3665813bd93</code></p>]]></description>
     </item>
     <item>
       <title>v5.5.4</title>
@@ -950,7 +951,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.5.3...v5.5.4</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.4/Cryptographic-Triangles-5.5.4-win-x64-setup.exe">Cryptographic-Triangles-5.5.4-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.4">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.4/Cryptographic-Triangles-5.5.4-win-x64-setup.exe">Cryptographic-Triangles-5.5.4-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>f580faa476ac80a84d73484127042bc3a0a7383b6375a82aedf4c758abfc9f5f</code></p>]]></description>
     </item>
     <item>
       <title>v5.5.3</title>
@@ -961,7 +962,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.5.2...v5.5.3</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.3/Cryptographic-Triangles-5.5.3-win-x64-setup.exe">Cryptographic-Triangles-5.5.3-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.3">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.3/Cryptographic-Triangles-5.5.3-win-x64-setup.exe">Cryptographic-Triangles-5.5.3-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>cd3726732d1e50c166b561d7b82632d1a26df522c8745f94384f18d50f4552e5</code></p>]]></description>
     </item>
     <item>
       <title>v5.5.2</title>
@@ -972,7 +973,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.5.1...v5.5.2</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.2/Cryptographic-Triangles-5.5.2-win-x64-setup.exe">Cryptographic-Triangles-5.5.2-win-x64-setup.exe</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.5.2/Cryptographic-Triangles-5.5.2-win-x64-setup.exe">Cryptographic-Triangles-5.5.2-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>905d8266e70f9409d5639ebc2d37e18584913218793ce36e705b762c8b8c6be0</code></p>]]></description>
     </item>
     <item>
       <title>v5.5.1</title>
@@ -983,7 +984,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p>Fix Tor v3 onion checksum: SHA-256 → SHA3-256</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.1">release page for v5.5.1</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.1">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.1">release page for v5.5.1</a></p>]]></description>
     </item>
     <item>
       <title>v5.5.0</title>
@@ -994,7 +995,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p>Dynamic HTTP seed discovery, remove hardcoded seeds</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.0">release page for v5.5.0</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.5.0">release page for v5.5.0</a></p>]]></description>
     </item>
     <item>
       <title>v5.4.4</title>
@@ -1005,7 +1006,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p>Updated seed nodes (7 onion seeds)</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.4">release page for v5.4.4</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.4">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.4">release page for v5.4.4</a></p>]]></description>
     </item>
     <item>
       <title>v5.4.3</title>
@@ -1016,7 +1017,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p>Tor v3 support, hidden service backend, health monitoring</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.3">release page for v5.4.3</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.3">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.3">release page for v5.4.3</a></p>]]></description>
     </item>
     <item>
       <title>v5.4.2</title>
@@ -1029,7 +1030,7 @@ ARM64 build via tri-pi repository.
       <description><![CDATA[<h2>What's Changed</h2>
 <ul><li>Fix version detection: prioritize exact tag match in genbuild.sh by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/3</li></ul>
 <p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.4.1...v5.4.2</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.2">release page for v5.4.2</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.2">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.2">release page for v5.4.2</a></p>]]></description>
     </item>
     <item>
       <title>v5.4.1</title>
@@ -1040,7 +1041,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.4.0...v5.4.1</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.1">release page for v5.4.1</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.1">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.1">release page for v5.4.1</a></p>]]></description>
     </item>
     <item>
       <title>v5.4.0</title>
@@ -1051,7 +1052,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.3.9...v5.4.0</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.0">release page for v5.4.0</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.0">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.4.0">release page for v5.4.0</a></p>]]></description>
     </item>
     <item>
       <title>v5.3.9</title>
@@ -1062,7 +1063,7 @@ ARM64 build via tri-pi repository.
       <category>release</category>
       <category>classic-wallet</category>
       <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v5.3.9</p>
-<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.3.9">release page for v5.3.9</a></p><p><strong>SHA-256:</strong> Published in the <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.3.9">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.3.9">release page for v5.3.9</a></p>]]></description>
     </item>
   </channel>
 </rss>
