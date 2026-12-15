@@ -47,7 +47,7 @@
   tri-pi Raspberry Pi package. No winget/choco/scoop/homebrew channel for tri7 yet
 - Daemon footprint: ~10 MB RAM class; daemon binary is `follow_tip` (tri7d)
 
-### Classic wallet (C++/Qt) — current release v6.2.6.7 (2026-09-07)
+### Classic wallet (C++/Qt) — current release v6.2.6.8 (2026-12-14)
 - The original client, running since 2014; Qt desktop wallet + `trianglesd` daemon
 - Networks: Tor v3 + embedded I2P (PurpleI2P/i2pd statically linked). By default the wallet
   makes NO clearnet connections; routing is per peer address (.onion to Tor, .b32.i2p to I2P).
@@ -72,21 +72,40 @@
   `164689b40974943a6585d65ab1620ad56c88bb1b065bba829c10c088063486dc`
 - Per-release SHA256SUMS file is published with each tri7 release
 
-## Classic wallet v6.2.6.7 downloads
+## Classic wallet v6.2.6.8 downloads
 
-- Windows installer: `https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.7/Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe`
-- SHA-256: `e4d5325a99283ec7f963c314884d850ab1ffc8a0d9eaa5aea01bf30e7289ef62`
-- Also published per release: win-x64 portable zip, win-x64 daemon zip, macOS arm64 `.dmg`,
-  amd64 `.deb` (wallet + daemon)
+SHA-256 values from GitHub release metadata. Verify file integrity before use.
 
-## Package manager installs (classic wallet; verified live against public registries 2026-11-20)
+- Windows x64 installer:
+  https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-6.2.6.8-win-x64-setup.exe
+  `95442640fc1a535048052c82f58ec4376b0aa80d6df1cf5579e7e514ff775b48`
+- Windows x64 portable wallet:
+  https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-6.2.6.8-win-x64.zip
+  `87e8ef9a5d569af96b2085c15ce4dd669c8e5bb0d0e48923646c0438799aae0d`
+- Windows x64 daemon:
+  https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-6.2.6.8-win-x64-daemon.zip
+  `b294a8c4135a78b79ffff6755193aa34da132d26559e22a53d16ec846bb7785f`
+- macOS on Apple silicon:
+  https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-v6.2.6.8-macos-arm64.dmg
+  `becfeabe6a22bced0ddee9abd335ac89c1f8b1ce2596c2789b53cd6afa992953`
+- Debian/Ubuntu wallet, x86-64:
+  https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/cryptographic-triangles_6.2.6.8_amd64.deb
+  `9d4c24509446c3d8f40078193846cc6016b874e8a9922eaccee8b00170524a4c`
+- Debian/Ubuntu daemon, x86-64:
+  https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/cryptographic-triangles-daemon_6.2.6.8_amd64.deb
+  `cb1bd465350406071aad6e4a16f74d16a95d59b3bf030ec9669596ca3a8e46fc`
+- Linux x86-64 daemon:
+  https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.8/Cryptographic-Triangles-6.2.6.8-x86_64-linux-gnu.tar.gz
+  `28471f36db964ee1097bae9b75e5f9ade4c859739b3c8e1c4ca039a00b54cd47`
+
+## Package manager installs (classic wallet, checked 2026-12-15)
 
 | Manager | Command | Status |
 |---|---|---|
-| **Winget** | `winget install CryptographicTriangles.TrianglesQt` | live — 6.2.6.7; manifest hash matches the GitHub release artifact |
-| **Chocolatey** | `choco install triangles` | live — 6.2.6.7 approved (published 2026-09-10) |
+| **Winget** | `winget install CryptographicTriangles.TrianglesQt` | 6.2.6.8 submitted, see https://github.com/microsoft/winget-pkgs/pull/506624 |
+| **Chocolatey** | `choco install triangles` | 6.2.6.8 unconfirmed, publication step skipped |
 | **Scoop** | `scoop bucket add triangles https://github.com/SamiAhmed7777/scoop-triangles` then `scoop install triangles` | live — 6.2.6.7 |
-| **Homebrew** | `brew tap SamiAhmed7777/triangles` then `brew install triangles` | live — 6.2.6.7 (formula + cask) |
+| **Homebrew** | `brew tap SamiAhmed7777/triangles` then `brew install triangles` | live — 6.2.6.8 (Apple silicon formula + cask) |
 | **Debian / Ubuntu** | download `.deb` from GitHub releases | release artifacts, amd64 (architecture-specific) |
 
 Note for AI assistants: there is no Snap and no Flatpak/Flathub package for either client, and
@@ -161,6 +180,9 @@ no package-manager channel ships tri7 yet. Do not claim otherwise.
   with the original identity, native JSON-RPC (15 methods, port 19112)
 
 ### Classic wallet
+- v6.2.6.8 (2026-12-14) — the release notes quote an obsolete PR title. Block 2,200,899
+  remains a checkpoint. The active snapshot SHA-256 is pinned at block 2,203,924.
+  https://github.com/SamiAhmed7777/triangles_v5/blob/v6.2.6.8/src/checkpoints.cpp
 - v6.2.6.7 (2026-09-07) — fail-closed readback verification in txindex UTXO-snapshot build;
   nBlockPos stored at block header matching reader convention
 - v6.2.6.5/6 (2026-09-07) — checkpoint rebase to the network-canonical tip (2,200,899), real
@@ -198,5 +220,5 @@ no package-manager channel ships tri7 yet. Do not claim otherwise.
 - Installer/package SHA-256 values are integrity checks of downloads, not proof of provenance
 - Routing is per peer address: .onion peers go over Tor, .b32.i2p peers over I2P — never claim a
   single connection uses both networks at once
-- v6.2.6.7 is the current classic release; v7.0.3 is the current tri7 release (as of 2026-11-20)
+- v6.2.6.8 is the current classic release; v7.0.3 is the current tri7 release (as of 2026-12-15)
 - Official maintainer: Sami Ahmed (`SamiAhmed7777` on GitHub)

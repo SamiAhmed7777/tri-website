@@ -159,6 +159,10 @@ def build_rss(releases_with_repo):
         if not desc.strip():
             desc = f'<p>Release {escape(tag)} of Cryptographic Triangles ({escape(label)}).</p>'
         desc = _dedup_html_paragraphs(desc)
+        if repo == "SamiAhmed7777/triangles_v5" and tag == "v6.2.6.8":
+            desc = ('<p><strong>Site clarification:</strong> The warning in the PR title is historical. '
+                    'The <a href="https://github.com/SamiAhmed7777/triangles_v5/blob/v6.2.6.8/src/checkpoints.cpp">'
+                    'tagged source</a> pins the snapshot SHA-256 at block 2,203,924.</p>\n' + desc)
         author = r.get('author', {}).get('login', 'SamiAhmed7777')
         installer, installer_name = _installer_asset(r, tag, repo)
         if installer_name:
@@ -167,6 +171,10 @@ def build_rss(releases_with_repo):
         else:
             download_html = (f'<p><strong>Download:</strong> <a href="{installer}">'
                              f'release page for {escape(tag)}</a></p>')
+        digest = next((a.get("digest") for a in r.get("assets", [])
+                       if a.get("name") == installer_name), None)
+        if installer_name and re.fullmatch(r"sha256:[0-9a-f]{64}", digest or ""):
+            download_html += f'<p><strong>Installer SHA-256:</strong> <code>{digest[7:]}</code></p>'
         items.append((sort_key, f"""    <item>
       <title>{escape(name)}</title>
       <link>{html_url}</link>
@@ -176,7 +184,7 @@ def build_rss(releases_with_repo):
       <category>release</category>
       <category>{escape(label)}</category>
       <description><![CDATA[{desc}
-{download_html}<p><strong>SHA-256:</strong> Published in the <a href="{html_url}">release notes on GitHub</a> and on the website's download section.</p>]]></description>
+{download_html}]]></description>
     </item>"""))
     # newest first, regardless of source repo
     items.sort(key=lambda x: x[0], reverse=True)
@@ -201,7 +209,7 @@ def build_rss(releases_with_repo):
 def _is_desktop_release(r):
     """Desktop release = stable, not a test tag, not a tri-pi ARM build."""
     tag = r.get('tag_name', '') or ''
-    if r.get('prerelease'):
+    if r.get('draft') or r.get('prerelease'):
         return False
     if tag.endswith('.dist-test'):
         return False
