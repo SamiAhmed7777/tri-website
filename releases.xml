@@ -9,8 +9,25 @@
     <managingEditor>noreply@cryptographic-triangles.org (Cryptographic Triangles)</managingEditor>
     <webMaster>noreply@cryptographic-triangles.org (Cryptographic Triangles)</webMaster>
     <copyright>Copyright © 2014–2026 Cryptographic Triangles. Released under the MIT License.</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 05:13:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:53:17 +0000</lastBuildDate>
     <generator>tri-website-rss-generator (GitHub Actions)</generator>
+    <item>
+      <title>Cryptographic Triangles 7.0.4</title>
+      <link>https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.4</link>
+      <guid isPermaLink="false">tri-release-tri7-v7.0.4-5e477db4</guid>
+      <pubDate>Mon, 21 Dec 2026 07:58:04 +0000</pubDate>
+      <author>noreply@github.com (github-actions[bot])</author>
+      <category>release</category>
+      <category>tri7</category>
+      <description><![CDATA[<p>Cryptographic Triangles v7.0.4</p>
+<h2>Downloads</h2>
+<pre><code class="language-">154f3b6925739dcf95dabf9ca27540b1b25f86f9c6dc3db7b9e403f97f166c88  CryptographicTriangles-7.0.4-win64-setup.exe
+3a0ced3c448566a12f355f5b679673391ac1f171f63a3c73d22b49c33bbbf8a2  CryptographicTriangles-7.0.4-win64-gui-portable-tor.zip</code></pre>
+<h2>The updater</h2>
+<p>This release ships the TUF trust root inside the package, at<br><code>trust/tri7-update-root.json</code> - the path the updater looks for.<br>A node without it has no authenticated source and its updater stays<br>inactive (fail-closed).</p>
+<p>The update channel is <code>https://updates.cryptographic-triangles.org/tri7/</code>.</p>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-setup.exe">CryptographicTriangles-7.0.4-win64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>154f3b6925739dcf95dabf9ca27540b1b25f86f9c6dc3db7b9e403f97f166c88</code></p>]]></description>
+    </item>
     <item>
       <title>v6.2.6.8</title>
       <link>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.8</link>
