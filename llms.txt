@@ -102,7 +102,7 @@ SHA-256 values from GitHub release metadata. Verify file integrity before use.
 
 | Manager | Command | Status |
 |---|---|---|
-| **Winget** | `winget install CryptographicTriangles.TrianglesQt` | 6.2.6.8 submitted, see https://github.com/microsoft/winget-pkgs/pull/506624 |
+| **Winget** | `winget install CryptographicTriangles.TrianglesQt` | 6.2.6.8 accepted upstream; WinGet client availability not yet verified. See https://github.com/microsoft/winget-pkgs/pull/506624 |
 | **Chocolatey** | `choco install triangles` | 6.2.6.8 unconfirmed, publication step skipped |
 | **Scoop** | `scoop bucket add triangles https://github.com/SamiAhmed7777/scoop-triangles` then `scoop install triangles` | live — 6.2.6.7 |
 | **Homebrew** | `brew tap SamiAhmed7777/triangles` then `brew install triangles` | live — 6.2.6.8 (Apple silicon formula + cask) |
