@@ -9,7 +9,7 @@
     <managingEditor>noreply@cryptographic-triangles.org (Cryptographic Triangles)</managingEditor>
     <webMaster>noreply@cryptographic-triangles.org (Cryptographic Triangles)</webMaster>
     <copyright>Copyright © 2014–2026 Cryptographic Triangles. Released under the MIT License.</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 00:21:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:50:19 +0000</lastBuildDate>
     <generator>tri-website-rss-generator (GitHub Actions)</generator>
     <item>
       <title>Cryptographic Triangles 7.0.4</title>
@@ -22,10 +22,15 @@
       <description><![CDATA[<p>Cryptographic Triangles v7.0.4</p>
 <h2>Downloads</h2>
 <pre><code class="language-">154f3b6925739dcf95dabf9ca27540b1b25f86f9c6dc3db7b9e403f97f166c88  CryptographicTriangles-7.0.4-win64-setup.exe
-3a0ced3c448566a12f355f5b679673391ac1f171f63a3c73d22b49c33bbbf8a2  CryptographicTriangles-7.0.4-win64-gui-portable-tor.zip</code></pre>
+09c2280d920ceeef1bc1f502e570a4020a50395332fce68aa3fe97a715876b0b  CryptographicTriangles-7.0.4-win64-gui-portable.exe
+3a0ced3c448566a12f355f5b679673391ac1f171f63a3c73d22b49c33bbbf8a2  CryptographicTriangles-7.0.4-win64-gui-portable-tor.zip</code></pre>
 <h2>The updater</h2>
 <p>This release ships the TUF trust root inside the package, at<br><code>trust/tri7-update-root.json</code> - the path the updater looks for.<br>A node without it has no authenticated source and its updater stays<br>inactive (fail-closed).</p>
 <p>The update channel is <code>https://updates.cryptographic-triangles.org/tri7/</code>.</p>
+<h2>Windows: the portable binary is now published as its own asset</h2>
+<p><code>CryptographicTriangles-7.0.4-win64-gui-portable.exe</code> is the portable<br>wallet GUI on its own, without the bundled Tor/I2P. The<br><code>-gui-portable-tor.zip</code> archive is the SAME binary plus the embedded<br>Tor and I2P routers, and it is the one you want if you want the wallet<br>to bring its own overlays.</p>
+<p>Wallets running 7.0.3 or earlier looked for the plain<br><code>-win64-gui-portable.exe</code> asset, and previously fell through to the<br><code>.zip</code> - which cannot be checked for a Windows PE header, so the update<br>was refused with "payload missing MZ (DOS) magic". The bare <code>.exe</code> is<br>published now, so those wallets update cleanly.</p>
+<p>Wallets running 7.0.4 use the signed TUF channel above and do not read<br>this page at all.</p>
 <p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-setup.exe">CryptographicTriangles-7.0.4-win64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>154f3b6925739dcf95dabf9ca27540b1b25f86f9c6dc3db7b9e403f97f166c88</code></p>]]></description>
     </item>
     <item>
