@@ -89,7 +89,7 @@
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5h6L9 22l8.5-11.5h-6L13 2z"/></svg>
           </span>
           <h3>tri7</h3>
-          <span class="chip chip-accent">v7.0.3 &middot; Nov 2026</span>
+          <span class="chip chip-accent">v7.0.4 &middot; Dec 2026</span>
         </div>
         <p class="client-tagline">The modern client: a Rust reimplementation that replays the chain
         bit-exact and carries a desktop wallet with a built-in explorer.</p>
@@ -143,30 +143,35 @@
     published with each release confirm that your download matches the release artifact byte for
     byte. They are an integrity check of the download, not a proof of where it was built.</p>
 
-    <h3 id="tri7-downloads" class="dl-subhead">tri7 v7.0.3 <span class="chip">released November 11, 2026</span></h3>
-    <p class="dl-note">Windows builds bundle a real Tor daemon (v16.0.1, hash-pinned,
-    supervisor-managed), so <code>.onion</code> peering works on a fresh machine with no extra
-    steps. The installer never touches your wallet file.</p>
+    <h3 id="tri7-downloads" class="dl-subhead">tri7 v7.0.4 <span class="chip">released December 21, 2026</span></h3>
+    <p class="dl-note">The Windows installer and the portable Tor zip bundle a real Tor daemon
+    (v16.0.1, hash-pinned, supervisor-managed), so <code>.onion</code> peering works on a fresh
+    machine with no extra steps; the bare <code>-gui-portable.exe</code> does not. The installer
+    never touches your wallet file.</p>
     <div class="table-wrap">
     <table>
       <thead><tr><th scope="col">File</th><th scope="col" class="num">Size</th><th scope="col">What it is</th></tr></thead>
       <tbody>
-        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-win64-setup.exe">CryptographicTriangles-7.0.3-win64-setup.exe</a></td><td class="num">8.4 MiB</td><td>Windows installer: node, GUI wallet, CLI, bundled Tor</td></tr>
-        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-win64-gui-portable-tor.zip">CryptographicTriangles-7.0.3-win64-gui-portable-tor.zip</a></td><td class="num">10.7 MiB</td><td>Windows portable, Tor included; unzip and run</td></tr>
-        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-linux-x64.tar.gz">CryptographicTriangles-7.0.3-linux-x64.tar.gz</a></td><td class="num">9.0 MiB</td><td>Linux x86-64 (glibc-matched distros)</td></tr>
-        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-macos-arm64.tar.gz">CryptographicTriangles-7.0.3-macos-arm64.tar.gz</a></td><td class="num">6.7 MiB</td><td>macOS on Apple silicon</td></tr>
+        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-setup.exe">CryptographicTriangles-7.0.4-win64-setup.exe</a></td><td class="num">13.7 MiB</td><td>Windows installer: node, GUI wallet, CLI, bundled Tor</td></tr>
+        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-gui-portable.exe">CryptographicTriangles-7.0.4-win64-gui-portable.exe</a></td><td class="num">20.4 MiB</td><td>Windows portable GUI wallet, single exe (no bundled Tor/I2P)</td></tr>
+        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-gui-portable-tor.zip">CryptographicTriangles-7.0.4-win64-gui-portable-tor.zip</a></td><td class="num">18.0 MiB</td><td>Windows portable, Tor and I2P included; unzip and run</td></tr>
+        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-setup-winget.exe">CryptographicTriangles-7.0.4-win64-setup-winget.exe</a></td><td class="num">10.2 MiB</td><td>Windows installer published for the winget package</td></tr>
+        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-linux-x64.tar.gz">CryptographicTriangles-7.0.4-linux-x64.tar.gz</a></td><td class="num">11.7 MiB</td><td>Linux x86-64 (glibc-matched distros)</td></tr>
+        <tr><td><a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-macos-arm64.tar.gz">CryptographicTriangles-7.0.4-macos-arm64.tar.gz</a></td><td class="num">9.2 MiB</td><td>macOS on Apple silicon</td></tr>
       </tbody>
     </table>
     </div>
     <details class="hash-block">
-      <summary>SHA-256 checksums (tri7 v7.0.3)</summary>
+      <summary>SHA-256 checksums (tri7 v7.0.4)</summary>
       <div class="hash-lines">
-        <p><code>707c8699a4af9d91b42eb0f43b2ef1762d17dfde7f7168171667fb9be26dd563&ensp;CryptographicTriangles-7.0.3-win64-setup.exe</code> <button class="copy-btn" data-copy="707c8699a4af9d91b42eb0f43b2ef1762d17dfde7f7168171667fb9be26dd563">Copy</button></p>
-        <p><code>49b60ceef911ad68c7c322e4c70a5e1da8f1280012506bcb926f9107f8524ed0&ensp;CryptographicTriangles-7.0.3-win64-gui-portable-tor.zip</code> <button class="copy-btn" data-copy="49b60ceef911ad68c7c322e4c70a5e1da8f1280012506bcb926f9107f8524ed0">Copy</button></p>
-        <p><code>ed7afe2f14622649b6e786c671f7f9c0c0dbe54aec9ea2c8d408c710dfc13130&ensp;CryptographicTriangles-7.0.3-linux-x64.tar.gz</code> <button class="copy-btn" data-copy="ed7afe2f14622649b6e786c671f7f9c0c0dbe54aec9ea2c8d408c710dfc13130">Copy</button></p>
-        <p><code>164689b40974943a6585d65ab1620ad56c88bb1b065bba829c10c088063486dc&ensp;CryptographicTriangles-7.0.3-macos-arm64.tar.gz</code> <button class="copy-btn" data-copy="164689b40974943a6585d65ab1620ad56c88bb1b065bba829c10c088063486dc">Copy</button></p>
+        <p><code>154f3b6925739dcf95dabf9ca27540b1b25f86f9c6dc3db7b9e403f97f166c88&ensp;CryptographicTriangles-7.0.4-win64-setup.exe</code> <button class="copy-btn" data-copy="154f3b6925739dcf95dabf9ca27540b1b25f86f9c6dc3db7b9e403f97f166c88">Copy</button></p>
+        <p><code>09c2280d920ceeef1bc1f502e570a4020a50395332fce68aa3fe97a715876b0b&ensp;CryptographicTriangles-7.0.4-win64-gui-portable.exe</code> <button class="copy-btn" data-copy="09c2280d920ceeef1bc1f502e570a4020a50395332fce68aa3fe97a715876b0b">Copy</button></p>
+        <p><code>3a0ced3c448566a12f355f5b679673391ac1f171f63a3c73d22b49c33bbbf8a2&ensp;CryptographicTriangles-7.0.4-win64-gui-portable-tor.zip</code> <button class="copy-btn" data-copy="3a0ced3c448566a12f355f5b679673391ac1f171f63a3c73d22b49c33bbbf8a2">Copy</button></p>
+        <p><code>d1b4feeacb4427c93ccd35428c61b34f729352ab834cb4cc7dcd7344a79c4326&ensp;CryptographicTriangles-7.0.4-win64-setup-winget.exe</code> <button class="copy-btn" data-copy="d1b4feeacb4427c93ccd35428c61b34f729352ab834cb4cc7dcd7344a79c4326">Copy</button></p>
+        <p><code>1a53971c29c8b10a38ee050c16554114ccfd1ab3c227a0bda5c9d00fdb3070db&ensp;CryptographicTriangles-7.0.4-linux-x64.tar.gz</code> <button class="copy-btn" data-copy="1a53971c29c8b10a38ee050c16554114ccfd1ab3c227a0bda5c9d00fdb3070db">Copy</button></p>
+        <p><code>1e6df1b64e3ae02b13e46decc3970140af522a60d8bb7baf1937859e79d87ecc&ensp;CryptographicTriangles-7.0.4-macos-arm64.tar.gz</code> <button class="copy-btn" data-copy="1e6df1b64e3ae02b13e46decc3970140af522a60d8bb7baf1937859e79d87ecc">Copy</button></p>
       </div>
-      <p class="hash-hint">A <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/SHA256SUMS">SHA256SUMS</a>
+      <p class="hash-hint">A <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/SHA256SUMS">SHA256SUMS</a>
       file is published with every tri7 release. The in-app updater verifies these same digests
       automatically. Other platforms: <a href="https://github.com/SamiAhmed7777/tri7/blob/master/BUILDING.md">build from
       source</a> (Rust 1.75+), the <a href="https://github.com/SamiAhmed7777/tridock">tridock</a> Docker image, or the
@@ -258,16 +263,15 @@
 
     <div class="release">
       <div class="release-head">
-        <span class="chip chip-accent">tri7 v7.0.3</span>
-        <span class="release-date">November 11, 2026</span>
-        <a class="release-link" href="https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.3">release notes</a>
+        <span class="chip chip-accent">tri7 v7.0.4</span>
+        <span class="release-date">December 21, 2026</span>
+        <a class="release-link" href="https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.4">release notes</a>
       </div>
       <ul>
-        <li>Bundled Tor daemon on Windows: real onion peering out of the box, status shown in the wallet.</li>
-        <li>Balance authority: the wallet total has one source; a partial index says &ldquo;balance as of hNNNN, index rebuilding&rdquo; instead of a stale number.</li>
-        <li>Staking self-heal: a stuck wallet view reports <code>staking_impaired</code> and names the <code>repairwallet</code> remedy.</li>
-        <li>Fresh installs recover from leftover state; legacy configs migrate automatically.</li>
-        <li>Secure-message outbox decrypts with the sending key; <code>addnode</code> works at runtime; I2P links get keepalives.</li>
+        <li>TUF update trust root now ships inside the package at <code>trust/tri7-update-root.json</code>; a node without it stays fail-closed. Update channel: <code>https://updates.cryptographic-triangles.org/tri7/</code>.</li>
+        <li>Windows: the portable GUI is published as its own asset, <code>CryptographicTriangles-7.0.4-win64-gui-portable.exe</code>; the <code>-gui-portable-tor.zip</code> is the same binary plus embedded Tor and I2P.</li>
+        <li>Wallets on 7.0.3 or earlier no longer fall through to the <code>.zip</code> and fail with &ldquo;payload missing MZ (DOS) magic&rdquo; when updating.</li>
+        <li>Wallets on 7.0.4 update through the signed TUF channel.</li>
       </ul>
     </div>
 
@@ -513,7 +517,7 @@
     </details>
     <details class="faq-item">
       <summary>Is this project still active?</summary>
-      <p>Yes. tri7 v7.0.3 shipped November 11, 2026, and the classic wallet v6.2.6.8 shipped
+      <p>Yes. tri7 v7.0.4 shipped December 21, 2026, and the classic wallet v6.2.6.8 shipped
       December 14, 2026. The <a href="https://blocks.cryptographic-triangles.org/">explorer</a> is
       live, releases have shipped on a steady cadence through 2026, and both repositories take
       issues and pull requests.</p>

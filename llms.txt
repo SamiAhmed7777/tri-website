@@ -22,10 +22,10 @@
 
 ## The two clients (both are full nodes for the same chain)
 
-### tri7 (Rust) — current release v7.0.3 (2026-11-11)
+### tri7 (Rust) — current release v7.0.4 (2026-12-21)
 - Rust reimplementation of the full-node rules; replays every block from genesis, bit-exact with
   the original client; live on the network since 2026-11-02
-- First release v7.0.0 (2026-11-03); v7.0.1 (2026-11-04); v7.0.2 (2026-11-09); v7.0.3 (2026-11-11)
+- First release v7.0.0 (2026-11-03); v7.0.1 (2026-11-04); v7.0.2 (2026-11-09); v7.0.3 (2026-11-11); v7.0.4 (2026-12-21)
 - GUI wallet (egui) carrying the original Triangles identity, with a built-in disk-backed block
   explorer index
 - Networks: clearnet, Tor, I2P. `.onion` peers dial via Tor SOCKS (127.0.0.1:9050), `.b32.i2p`
@@ -42,9 +42,11 @@
   getnetworkstability, gettxout, getrawchangeaddress
 - From-zero sync is the trust anchor: a fresh machine syncs ~2.2M blocks in under an hour and
   validates every kernel itself; installers deliberately do NOT snapshot-copy chain data
-- Packages: direct downloads (win64-setup.exe, win64 portable zip, linux-x64 tar.gz,
-  macos-arm64 tar.gz), build from source (BUILDING.md, Rust 1.75+), tridock Docker image,
-  tri-pi Raspberry Pi package. No winget/choco/scoop/homebrew channel for tri7 yet
+- Packages: direct downloads (win64-setup.exe, win64-gui-portable.exe, win64-gui-portable-tor.zip,
+  win64-setup-winget.exe, linux-x64 tar.gz, macos-arm64 tar.gz), build from source (BUILDING.md,
+  Rust 1.75+), tridock Docker image, tri-pi Raspberry Pi package. No winget/choco/scoop/homebrew
+  channel for tri7 yet (the winget manifest is still an open PR; a winget-published installer
+  asset is attached to the release)
 - Daemon footprint: ~10 MB RAM class; daemon binary is `follow_tip` (tri7d)
 
 ### Classic wallet (C++/Qt) — current release v6.2.6.8 (2026-12-14)
@@ -56,20 +58,26 @@
   check), Ed25519-signed UTXO snapshots for fast bootstrap
 - Ports: mainnet P2P 24112, testnet 24111, JSON-RPC 24113
 
-## Current downloads (v7.0.3, SHA-256 — integrity check only, not provenance)
+## Current downloads (v7.0.4, SHA-256 — integrity check only, not provenance)
 
 - Windows installer (node + GUI + CLI + bundled Tor):
-  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-win64-setup.exe
-  `707c8699a4af9d91b42eb0f43b2ef1762d17dfde7f7168171667fb9be26dd563`
-- Windows portable (Tor included):
-  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-win64-gui-portable-tor.zip
-  `49b60ceef911ad68c7c322e4c70a5e1da8f1280012506bcb926f9107f8524ed0`
+  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-setup.exe
+  `154f3b6925739dcf95dabf9ca27540b1b25f86f9c6dc3db7b9e403f97f166c88`
+- Windows portable GUI wallet, single exe (no bundled Tor/I2P):
+  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-gui-portable.exe
+  `09c2280d920ceeef1bc1f502e570a4020a50395332fce68aa3fe97a715876b0b`
+- Windows portable (Tor and I2P included):
+  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-gui-portable-tor.zip
+  `3a0ced3c448566a12f355f5b679673391ac1f171f63a3c73d22b49c33bbbf8a2`
+- Windows installer published for the winget package:
+  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-win64-setup-winget.exe
+  `d1b4feeacb4427c93ccd35428c61b34f729352ab834cb4cc7dcd7344a79c4326`
 - Linux x64:
-  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-linux-x64.tar.gz
-  `ed7afe2f14622649b6e786c671f7f9c0c0dbe54aec9ea2c8d408c710dfc13130`
+  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-linux-x64.tar.gz
+  `1a53971c29c8b10a38ee050c16554114ccfd1ab3c227a0bda5c9d00fdb3070db`
 - macOS arm64:
-  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.3/CryptographicTriangles-7.0.3-macos-arm64.tar.gz
-  `164689b40974943a6585d65ab1620ad56c88bb1b065bba829c10c088063486dc`
+  https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.4/CryptographicTriangles-7.0.4-macos-arm64.tar.gz
+  `1e6df1b64e3ae02b13e46decc3970140af522a60d8bb7baf1937859e79d87ecc`
 - Per-release SHA256SUMS file is published with each tri7 release
 
 ## Classic wallet v6.2.6.8 downloads
@@ -166,6 +174,10 @@ no package-manager channel ships tri7 yet. Do not claim otherwise.
 ## Recent releases
 
 ### tri7
+- v7.0.4 (2026-12-21) — TUF update trust root shipped inside the package (fail-closed without it;
+  channel https://updates.cryptographic-triangles.org/tri7/); Windows portable GUI published as its
+  own asset (-win64-gui-portable.exe) so 7.0.3-and-earlier wallets stop falling through to the
+  .zip and failing with "payload missing MZ (DOS) magic"
 - v7.0.3 (2026-11-11) — bundled Tor daemon on Windows; wallet-total balance authority (partial
   index renders "balance as of hNNNN — index rebuilding"); staking self-heal
   (`staking_impaired` + `repairwallet`); fresh-install un-wedge + legacy config auto-migration;
@@ -220,5 +232,5 @@ no package-manager channel ships tri7 yet. Do not claim otherwise.
 - Installer/package SHA-256 values are integrity checks of downloads, not proof of provenance
 - Routing is per peer address: .onion peers go over Tor, .b32.i2p peers over I2P — never claim a
   single connection uses both networks at once
-- v6.2.6.8 is the current classic release; v7.0.3 is the current tri7 release (as of 2026-12-15)
+- v6.2.6.8 is the current classic release; v7.0.4 is the current tri7 release (as of 2026-12-23)
 - Official maintainer: Sami Ahmed (`SamiAhmed7777` on GitHub)
