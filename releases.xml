@@ -9,8 +9,38 @@
     <managingEditor>noreply@cryptographic-triangles.org (Cryptographic Triangles)</managingEditor>
     <webMaster>noreply@cryptographic-triangles.org (Cryptographic Triangles)</webMaster>
     <copyright>Copyright © 2014–2026 Cryptographic Triangles. Released under the MIT License.</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 06:00:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:19:30 +0000</lastBuildDate>
     <generator>tri-website-rss-generator (GitHub Actions)</generator>
+    <item>
+      <title>v6.2.7.1</title>
+      <link>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.7.1</link>
+      <guid isPermaLink="false">tri-release-classic-wallet-v6.2.7.1-2ad71da2</guid>
+      <pubDate>Thu, 31 Dec 2026 06:06:56 +0000</pubDate>
+      <author>noreply@github.com (github-actions[bot])</author>
+      <category>release</category>
+      <category>classic-wallet</category>
+      <description><![CDATA[<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.9...v6.2.7.1</p>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.7.1/Cryptographic-Triangles-6.2.7.1-win-x64-setup.exe">Cryptographic-Triangles-6.2.7.1-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>2b802c37aa48fc03672f714cb6267c84a561ae10e450f0a16a5d0d48ea05a347</code></p>]]></description>
+    </item>
+    <item>
+      <title>Cryptographic Triangles 7.0.6</title>
+      <link>https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.6</link>
+      <guid isPermaLink="false">tri-release-tri7-v7.0.6-1074ca23</guid>
+      <pubDate>Thu, 31 Dec 2026 06:06:52 +0000</pubDate>
+      <author>noreply@github.com (github-actions[bot])</author>
+      <category>release</category>
+      <category>tri7</category>
+      <description><![CDATA[<p>Cryptographic Triangles v7.0.6</p>
+<h2>Downloads</h2>
+<pre><code class="language-">c0e2322ea93304c86889af9720d40766aa368b4e2e2b3f13cb12860b02aaf816  CryptographicTriangles-7.0.6-linux-x64.tar.gz
+0c1fe87f413a659c7bbbc4c065860cfef4b0a2f03aca3f6cb9cf248e534ffceb  CryptographicTriangles-7.0.6-macos-arm64.tar.gz
+a76d1685e5793b405c11dd891b239aa108728192502191ed045fe0ac872212fb  CryptographicTriangles-7.0.6-win64-gui-portable-tor.zip
+00a758746195ff99bc9ccf9cc4b12ba4412472cf375b1b8114e6353a052543b7  CryptographicTriangles-7.0.6-win64-setup.exe</code></pre>
+<h2>The updater</h2>
+<p>This release ships the TUF trust root inside the package, at<br><code>trust/tri7-update-root.json</code> - the path the updater looks for.<br>A node without it has no authenticated source and its updater stays<br>inactive (fail-closed).</p>
+<p>The update channel is <code>https://updates.cryptographic-triangles.org/tri7/</code>.</p>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/tri7/releases/download/v7.0.6/CryptographicTriangles-7.0.6-win64-setup.exe">CryptographicTriangles-7.0.6-win64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>00a758746195ff99bc9ccf9cc4b12ba4412472cf375b1b8114e6353a052543b7</code></p>]]></description>
+    </item>
     <item>
       <title>v6.2.6.9</title>
       <link>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.9</link>
