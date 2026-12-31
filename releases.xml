@@ -9,8 +9,52 @@
     <managingEditor>noreply@cryptographic-triangles.org (Cryptographic Triangles)</managingEditor>
     <webMaster>noreply@cryptographic-triangles.org (Cryptographic Triangles)</webMaster>
     <copyright>Copyright © 2014–2026 Cryptographic Triangles. Released under the MIT License.</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 23:28:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:00:30 +0000</lastBuildDate>
     <generator>tri-website-rss-generator (GitHub Actions)</generator>
+    <item>
+      <title>v6.2.6.9</title>
+      <link>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.9</link>
+      <guid isPermaLink="false">tri-release-classic-wallet-v6.2.6.9-c29d856f</guid>
+      <pubDate>Thu, 31 Dec 2026 02:13:58 +0000</pubDate>
+      <author>noreply@github.com (github-actions[bot])</author>
+      <category>release</category>
+      <category>classic-wallet</category>
+      <description><![CDATA[<h2>What's Changed</h2>
+<em> Define shared desktop update trust policy and offline tests by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/35
+</em> Add offline TRI ENS script record parser for classic wallet by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/36
+<em> Authenticated TUF updater: native tough verifier helper, policy, durable high-water, install guards, rollback by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/37
+</em> Harden classic authenticated updater after security review by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/38
+<em> Fix shadowed nType in address-index key serialization (getaddresstxids returns empty) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/40
+</em> Credit SamiAhmed7777 for Cryptographic Triangles contributions by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/43
+<em> Harden the classic authenticated updater: fail-closed restart recovery by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/41
+</em> Add native classic wallet ENS lookup/recheck/Send-to UI by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/44
+<em> Stage and verify ENS runtime beside desktop package by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/45
+</em> Fix classic onion recipient wire command and require opt-in by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/39
+<em> ENS: the classic wallet gets the full ENS surface by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/46
+</em> Add isolated TRI native payment and reorg test network by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/50
+<em> Fix triangles-cli abort on numeric-looking RPC arguments by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/51
+</em> Classic wallet: Tor status dialog and clickable Tor indicator by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/52
+<em> Fix Tor status after stop and synchronize background diagnostics by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/53
+</em> Fix macOS link and preserve legacy Tor state on migration by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/56
+<em> Add opt-in Classic outpoint snapshots for wallet operators by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/55
+</em> Show 'Cryptographic Triangles Classic' in user-visible names by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/57
+<em> Classic wallet: unify embedded Tor SOCKS port (19099) by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/54
+</em> Report clean shutdown status for future authenticated update install by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/61
+<em> Classic: C++ startup splash, preserve wallet branding by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/58
+</em> Bind foreground Classic update to exact authenticated package by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/62
+<em> Integrate verified Windows handoff with normal GUI shutdown by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/63
+</em> Package the production Classic updater verifier by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/60
+<em> Classic updater: verified Windows managed application transaction and rollback by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/64
+</em> Classic updater: real NSIS package extraction without touching the installed wallet by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/65
+<em> Classic updater: require positive native chain WAL durability on armed shutdown by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/66
+</em> Classic updater: compose exact Windows shutdown, managed activation and reported relaunch by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/67
+<em> Classic updater: authenticate managed inventories from signed release provenance by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/69
+</em> Classic updater: package detached coordinator and wire explicit Update now by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/70
+<em> Release expired IBD block-request slots before window checks by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/72
+</em> Preserve fleet bootstrap peers for initial block download by @SamiAhmed7777 in https://github.com/SamiAhmed7777/triangles_v5/pull/73
+<p><strong>Full Changelog</strong>: https://github.com/SamiAhmed7777/triangles_v5/compare/v6.2.6.8...v6.2.6.9</p>
+<p><strong>Download:</strong> <a href="https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.9/Cryptographic-Triangles-6.2.6.9-win-x64-setup.exe">Cryptographic-Triangles-6.2.6.9-win-x64-setup.exe</a></p><p><strong>Installer SHA-256:</strong> <code>f674d6aea41ce1fe23f62a909a942902ce65166125a3d5e1a9928818813b4ce3</code></p>]]></description>
+    </item>
     <item>
       <title>Cryptographic Triangles 7.0.4</title>
       <link>https://github.com/SamiAhmed7777/tri7/releases/tag/v7.0.4</link>
